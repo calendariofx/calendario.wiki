@@ -1,5 +1,16 @@
 Want to know more which version suits, or which version does your work just fine or just want to know. You'll find here every thing about the changes we have made. How to understand version. Ex: `3.1.0 (TimeOn!)`, 3 is the major version, 1 is the minor update, and 0 represents the revision of the minor update. And the (TimeOn!) is the major version name. To know about the changes we are about to make in the next version, go to [Milestones](https://github.com/codrops/Calendario/wiki/Milestones)
 
+# v4.0.0 (FrozenTime!)
++ Change of format, change in processing technique. Full jQuery style format! This helped us to reduce the file size by 20%.
++ Recurring events removed, wait, I meant they have gone through a change. No more uncertainty. Definite start date to definite end date.
++ `TODAY` event deprecated, and removed. Strict format rules to be enforced.
++ Plus side, new values added. 
+`[{content: "An event", url: 'http://etc', allDay: true, repeat: 'YEARLY', note: 'Busy day', category: 'work', endDate: '12-30-2056'}]`
++ Recurring events `repeat: 'YEARLY', repeat: 'MONTHLY', repeat: 'INTERVAL', repeat: 'MON, TUE, SUN'`
++ `finish.calendar.calendario` triggered when all calendario objects have been initialized.
++ No need to keep a tab of all the instances, not need to even access them. Everything is automatic.
++ No need to wrap content, it will be done by Calendario, i.e., either `<span>` or `<a>`.
+
 # v3.2.0 (TimeOn!)
 + `newday.calendar.trigger`, this is triggered when today is over and we come to the next day. If you are in the current month or if the new day is in the next month it auto updates the day. 
 + Time support for `10-DD-YYYY` and `10-DD-1996` like dates.
