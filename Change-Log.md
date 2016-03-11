@@ -1,5 +1,12 @@
 Want to know more which version suits, or which version does your work just fine or just want to know. You'll find here every thing about the changes we have made. How to understand version. Ex: `3.1.0 (TimeOn!)`, 3 is the major version, 1 is the minor update, and 0 represents the revision of the minor update. And the (TimeOn!) is the major version name. To know about the changes we are about to make in the next version, go to [Milestones](https://github.com/codrops/Calendario/wiki/Milestones)
 
+# v5.0.1 (HangingTime!)
++ Bug fix #13
+
+# v5.0.0 (HangingTime!)
++ Events on dates of the previous or next months that is emptydates
++ Bug fixes
+
 # v4.1.0 (FrozenTime!)
 + Minor Bug Fixes
 
